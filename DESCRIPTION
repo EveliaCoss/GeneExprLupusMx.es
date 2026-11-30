@@ -1,12 +1,20 @@
 Package: GeneExprLupusMx.es
 Type: Translation-module
-Title: What the package does (short line)
+Title: Spanish Translation of the 'GeneExprLupusMx' Help Pages
 Version: 1.0
-Date: 2024-05-26
-Author: Who wrote it
-Maintainer: Who to complain to <yourfault@somewhere.net>
-Description: More about what it does (maybe more than one line)
+Date: 2026-11-29
+Authors@R: 
+    person(given = "Evelia", family = "Coss", 
+      email = "ecossnav@gmail.com", 
+      role = c("aut", "cre", "cph"),
+      comment = c(ORCID = "0000-0002-7087-2977"))
+Description: Traducción al español de las páginas de ayuda del paquete
+  'GeneExprLupusMx', que se muestran con 'rdlocal' al usar
+  Sys.setLanguage("es"). Spanish translation of the help pages of the
+  'GeneExprLupusMx' package, shown with 'rdlocal' after
+  Sys.setLanguage("es").
 License: MIT + file LICENSE
+Encoding: UTF-8
 Language: es
 Translates: GeneExprLupusMx (== 0.1.0.9000)
 LazyData: true
